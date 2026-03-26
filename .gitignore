@@ -1,0 +1,9 @@
+node_modules/
+dexcook-backend/node_modules/
+dexcook-frontend/build/
+dexcook-frontend/.dart_tool/
+dexcook_frontend/build/
+dexcook_frontend/.dart_tool/
+dexcook-backend/dist/
+dexcook-backend/dist/
+dexcook-backend/tsconfig.build.tsbuildinfo
