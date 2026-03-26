@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'features/inventory/screens/inventory_screen.dart';
+import 'features/crm/screens/crm_screen.dart';
+import 'features/sales/screens/sales_screen.dart';
+import 'features/purchasing/screens/purchasing_screen.dart';
 
 void main() {
   runApp(const DexcookApp());
@@ -40,22 +44,34 @@ class DashboardScreen extends StatelessWidget {
             ListTile(
               leading: const Icon(Icons.inventory),
               title: const Text('Inventory'),
-              onTap: () {},
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(context, MaterialPageRoute(builder: (context) => const InventoryScreen()));
+              },
             ),
             ListTile(
               leading: const Icon(Icons.people),
               title: const Text('CRM'),
-              onTap: () {},
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(context, MaterialPageRoute(builder: (context) => const CrmScreen()));
+              },
             ),
             ListTile(
               leading: const Icon(Icons.point_of_sale),
               title: const Text('Sales'),
-              onTap: () {},
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(context, MaterialPageRoute(builder: (context) => const SalesScreen()));
+              },
             ),
             ListTile(
               leading: const Icon(Icons.shopping_cart),
               title: const Text('Purchasing'),
-              onTap: () {},
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(context, MaterialPageRoute(builder: (context) => const PurchasingScreen()));
+              },
             ),
           ],
         ),
